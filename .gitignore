@@ -1,0 +1,18 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Claves y configuración personal (NUNCA subir a Git)
+.env
+
+# Base de datos local (son tus datos personales)
+data/*.db
+data/*.db-journal
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
